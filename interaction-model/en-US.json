@@ -1,7 +1,7 @@
 {
   "interactionModel": {
     "languageModel": {
-      "invocationName": "open claw",
+      "invocationName": "melody claw",
       "intents": [
         {
           "name": "AMAZON.HelpIntent",
@@ -29,6 +29,7 @@
           ],
           "samples": [
             "ask {command}",
+            "to {command}",
             "run {command}",
             "query {command}",
             "check {command}",
@@ -37,7 +38,13 @@
             "tell me {command}",
             "do {command}",
             "execute {command}",
-            "perform {command}"
+            "perform {command}",
+            "about {command}",
+            "for {command}",
+            "{command} please",
+            "question {command}",
+            "hey {command}",
+            "try {command}"
           ]
         },
         {
