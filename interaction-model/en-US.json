@@ -1,0 +1,65 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "open claw",
+      "intents": [
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "CommandIntent",
+          "slots": [
+            {
+              "name": "command",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "ask {command}",
+            "run {command}",
+            "query {command}",
+            "check {command}",
+            "what is {command}",
+            "what's {command}",
+            "tell me {command}",
+            "do {command}",
+            "execute {command}",
+            "perform {command}"
+          ]
+        },
+        {
+          "name": "SendIntent",
+          "slots": [
+            {
+              "name": "command",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "send {command}",
+            "fire {command}",
+            "dispatch {command}",
+            "trigger {command}",
+            "launch {command}",
+            "start {command}",
+            "kick off {command}",
+            "deploy {command}"
+          ]
+        }
+      ]
+    }
+  }
+}
